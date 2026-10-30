@@ -1,5 +1,6 @@
 ### Pages
 
+- [Home](Home)
 
 **Docs**
 - [Agents](Agents)
